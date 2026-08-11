@@ -68,11 +68,6 @@
        it as part of the .NET project and never pack it. Only wwwroot\** ships. Without these
        removes the Razor SDK's default globs sweep Client\package.json, package-lock.json and
        tsconfig.json into content\ + contentFiles\, which then get copied into consuming projects. -->
-  <ItemGroup>
-    <Compile Remove="Client\**" />
-    <Content Remove="Client\**" />
-    <None Remove="Client\**" />
-  </ItemGroup>
 
   <!-- Tests\ has its own project (Tests\Umb.CacheManager.Tests.csproj); without this
        exclusion the default recursive **/*.cs glob here would also compile the test sources
